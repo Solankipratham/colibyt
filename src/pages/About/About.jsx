@@ -1,5 +1,4 @@
 import React from "react";
-import { FaLinkedin, FaFacebook, FaTwitter } from "react-icons/fa";
 
 import { FaHistory, FaBullseye } from "react-icons/fa";
 import {
@@ -336,61 +335,6 @@ const AboutUs = () => {
               A vision statement focuses on the potential inherent in the
               company’s future; it’s about what they intend to be.
             </p>
-          </div>
-        </div>
-      </div>
-
-      {/* CEO Message Section */}
-      <div className="rounded-xl">
-        <div className="flex flex-col md:flex-row items-center justify-center gap-x-5 text-black px-10 rounded-lg">
-          <div className="md:w-2/3">
-            <h3 className="text-2xl font-semibold text-blue-700">
-              Mauricio Correa
-            </h3>
-            <p className="text-lg mb-6">
-              This year has been a pivotal one for our software development
-              company, with a strong focus on blockchain projects and enterprise
-              solutions for government sectors. We have expanded our
-              technological leadership in blockchain, catalyzing economic
-              engines and establishing links with leading economies in a
-              competitive market. Looking ahead, the projections for 2025 are
-              very promising. Our company is dedicated to advancing new
-              technologies in AI, quantum algorithms, and blockchain. We are
-              committed to innovation and excellence, driving forward with the
-              same passion and dedication that has brought us success thus far.
-              We look forward to continuing our growth and delivering
-              exceptional solutions to our clients.
-            </p>
-            <div className="mt-6">
-              <p className="text-blue-700 font-semibold">Social Media</p>
-              <div className="flex items-center gap-x-4 mt-4">
-                <a
-                  href="#"
-                  className="transform transition-transform duration-300 hover:scale-125"
-                >
-                  <FaFacebook size={25} />
-                </a>
-                <a
-                  href="#"
-                  className="transform transition-transform duration-300 hover:scale-125"
-                >
-                  <FaTwitter size={25} />
-                </a>
-                <a
-                  href="#"
-                  className="transform transition-transform duration-300 hover:scale-125"
-                >
-                  <FaLinkedin size={25} />
-                </a>
-              </div>
-            </div>
-          </div>
-          <div className="md:w-1/3">
-            <img
-              src="/Images/mauro.png"
-              alt="mauro"
-              className="w-58 h-54 object-cover center rounded-full "
-            />
           </div>
         </div>
       </div>

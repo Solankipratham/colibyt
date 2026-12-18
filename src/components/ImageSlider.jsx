@@ -7,18 +7,14 @@ import { Autoplay } from "swiper/modules"; // Import the Autoplay module
 
 import laconic from "/Images/laconiclogo.png";
 import aramco from "/Images/aramcologo.png";
-import bywinn from "/Images/bywinn.png";
 
 const ImageSlider = () => {
   // Use the imported images in the array
   const images = [
-    bywinn,
     aramco,
     laconic,
-    bywinn,
     aramco,
     laconic,
-    bywinn,
     aramco,
     laconic,
   ];

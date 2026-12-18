@@ -98,39 +98,6 @@ const Design = () => {
         </div>
       </section>
 
-      <div className="flex flex-col justify-center items-center gap-y-10 sm:gap-y-20 py-12">
-        <div className="max-w-screen-xl w-full flex flex-col justify-center gap-x-10 lg:flex-row items-center space-y-8 lg:space-y-0">
-          {/* Left Section: Image */}
-
-          <div className="w-full lg:w-1/2 text-center lg:text-left">
-            <h2 className="text-4xl font-semibold text-gray-800 mb-4">
-              Bywinn
-            </h2>
-            <p className="text-lg text-gray-600 mb-6">
-              ByWinn delivers innovative and tailored digital solutions,
-              including web design and e-commerce platforms, to help businesses
-              succeed. We combine creativity, technical expertise, and
-              collaboration to create impactful results.
-            </p>
-            <Link
-              to={"https://bywinn.com/"}
-              className="inline-block text-blue-500 font-medium text-lg hover:text-blue-700 transition-colors"
-            >
-              Discover Bywinn →
-            </Link>
-          </div>
-
-          {/* Right Section: Text */}
-          <div className="w-full lg:w-1/3">
-            <img
-              src="/Images/bywinnpage.png" // Placeholder image, replace with your actual image
-              alt="Roundrush Interface"
-              className="w-full h-auto rounded-lg shadow-lg"
-            />
-          </div>
-        </div>
-      </div>
-
       <div className="py-16 text-center px-10">
         <h1 className="text-3xl sm:text-4xl font-bold mb-4">
           Discover our clients

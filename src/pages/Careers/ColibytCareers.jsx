@@ -5,13 +5,6 @@ import { FaUserMd, FaGraduationCap, FaMoneyBillWave, FaRocket, FaCalendarAlt, Fa
 function ColibytCareers() {
     // const testimonials = [
     //     {
-    //       image: "/src/assets/Images/mauro.png", // Replace with actual image URL
-    //       name: "Mauricio Correa",
-    //       position: "Chief executive officer",
-    //       quote:
-    //         "I enjoy working for Colibyt because the work atmosphere is fantastic, like a home away from home. We all come from different ethnic backgrounds but still manage to feel like one big happy family striving for the same goal – to always deliver for our clients no matter how tall the task may be.",
-    //     },
-    //     {
     //       image: "/public/Images/Maria-Paula.png", // Replace with actual image URL
     //       name: "Maria Paula",
     //       position: "Chief Marketing Officer",

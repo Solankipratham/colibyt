@@ -1,9 +1,6 @@
 import React, { useEffect } from "react";
 import DynamicText from "../../components/DynamicText";
-import { MdOutlineMessage } from "react-icons/md";
 import { FiArrowRight } from "react-icons/fi";
-import { FaPhoneAlt } from "react-icons/fa";
-import personImage from "../../assets/Images/mauro.png";
 import ServiceCard from "../../components/ServiceCard";
 import { HiOutlineDevicePhoneMobile } from "react-icons/hi2";
 import { IoHardwareChipOutline } from "react-icons/io5";
@@ -101,40 +98,6 @@ const servicesData = [
     ],
   },
 ];
-
-const QuoteSection = () => {
-  return (
-    <div className="rounded-xl ">
-      {/* <div className="flex flex-col md:flex-row items-center just gap-x-5 text-black p-5 rounded-lg">
-        <div className="md:w-2/3">
-          <div className="text-5xl mb-2">“</div>
-          <p className="text-lg mb-6">
-            This year has been a pivotal one for our software development
-            company, with a strong focus on blockchain projects and enterprise
-            solutions for government sectors. We have expanded our technological
-            leadership in blockchain, catalyzing economic engines and
-            establishing links with leading economies in a competitive market.
-            Looking ahead, the projections for 2025 are very promising. Our
-            company is dedicated to advancing new technologies in AI, quantum
-            algorithms, and blockchain. We are committed to innovation and
-            excellence, driving forward with the same passion and dedication
-            that has brought us success thus far. We look forward to continuing
-            our growth and delivering exceptional solutions to our clients.
-          </p>
-          <h2 className="font-bold">Mauricio Correa</h2>
-          <p>Chief Executive Officer</p>
-        </div>
-        <div className="md:w-1/3 items-center flex justify-center">
-          <img
-            src={personImage}
-            alt="mauro"
-            className="w-58 h-54 object-cover rounded-full sm:mt-0"
-          />
-        </div>
-      </div> */}
-    </div>
-  );
-};
 
 const Home = () => {useEffect(() => {
   // Reset scroll position when the page is loaded
@@ -317,11 +280,6 @@ const Home = () => {useEffect(() => {
             financial impacts to ensure we deliver sustainable outcomes.
           </p>
         </div>
-      </div>
-
-      {/* Quote Section */}
-      <div className="">
-        <QuoteSection />
       </div>
 
       {/* Case Study */}

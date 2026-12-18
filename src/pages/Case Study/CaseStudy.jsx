@@ -1,25 +1,12 @@
 import React from "react";
 import { DiReact } from "react-icons/di";
 import { TbBrandMongodb } from "react-icons/tb";
-import bywinn from "/Images/bywinnpage.png";
 import aramco from "/Images/aramco.png";
 import laconic from "/Images/laconic.png";
 import CaseStudyCard from "../../components/CaseStudyCard";
 import { Link } from "react-router-dom";
 
 const caseStudies = [
-  {
-    category: "Computer Software",
-    title: "Bywinn",
-    description:
-      "ByWinn delivers innovative and tailored digital solutions, including web design and e-commerce platforms, to help businesses succeed. We combine creativity, technical expertise, and collaboration to create impactful results. Success is our promise in every project we undertake.",
-    industry: "Computer software",
-    country: "US",
-    technologies: [{ icon: <DiReact /> }, { icon: <TbBrandMongodb /> }],
-    buttonText: "READ CASE",
-    buttonLink: "https://bywinn.com/",
-    imageSrc: bywinn, // Correctly passing the image path
-  },
   {
     category: "Computer Software",
     title: "aramco",
